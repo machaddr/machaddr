@@ -1,5 +1,5 @@
 <p align="center">
-  <img align="middle" src="tux.png" width="20%" alt="Tux, the Linux penguin" title="Tux by Larry Ewing (lewing@isc.tamu.edu), drawn with GIMP">&emsp;&emsp;<img align="middle" src="bookshelf.jpeg" width="60%" alt="Books on UNIX, C, C++, Perl, Python and Scheme">
+  <img align="middle" src="tux.png" width="15%" alt="Tux, the Linux penguin" title="Tux by Larry Ewing (lewing@isc.tamu.edu), drawn with GIMP">&emsp;<img align="middle" src="bookshelf.jpeg" width="55%" alt="Books on UNIX, C, C++, Perl, Python and Scheme"><img align="middle" src="lispica_logo.png" width="24%" alt="Lispica logo">
 </p>
 
 <h1 align="center">André Machado</h1>
