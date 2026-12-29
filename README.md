@@ -1,4 +1,4 @@
-<p align="center"><a href="https://386linux.falanet.org/screenshots.html"><img src="https://raw.githubusercontent.com/machaddr/386linux/4ed92b37db7118c665ae59970e132a1b83031625/assets/386linux-syslinux-boot-menu.png" width="36%" alt="SYSLINUX boot menu on the 386Linux VGA console"><img src="https://raw.githubusercontent.com/machaddr/386linux/4ed92b37db7118c665ae59970e132a1b83031625/assets/386linux-midnight-commander.png" width="32%" alt="Midnight Commander"><img src="https://raw.githubusercontent.com/machaddr/386linux/4ed92b37db7118c665ae59970e132a1b83031625/assets/386linux-vim-cpp.png" width="32%" alt="Vim"></a></p>
+<p align="center"><img src="bookshelf.jpeg" width="512" alt="Books on UNIX, C, C++, Perl, Python and Scheme"></p>
 
 <h1 align="center">André Machado</h1>
 
